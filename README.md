@@ -80,13 +80,13 @@ cd speech-assistant
 Windows
 
 ```bash
-python -m venv myra
+python -m venv anith
 ```
 
 Activate the virtual environment
 
 ```bash
-myra\Scripts\activate
+anith\Scripts\activate
 ```
 
 ### Install dependencies
