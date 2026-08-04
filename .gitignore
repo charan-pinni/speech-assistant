@@ -1,0 +1,6 @@
+myra/
+__pycache__/
+*.pyc
+uploads/
+.env
+.vscode/
